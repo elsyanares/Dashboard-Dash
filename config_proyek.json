@@ -1,0 +1,35 @@
+{
+  "api_url": "http://172.16.1.34/redcap/api/",
+  "projects": [
+    {
+      "id": "STROKE_GWAS",
+      "nama": "Stroke Registry (GWAS)",
+      "token": "C5F7D20DAD561EA538663365BE70818A"
+    },
+    {
+      "id": "NEUROPRECISE",
+      "nama": "Pelayanan Neuroprecise",
+      "token": "BE4458ADC237BD1BFF028045B5D3A027"
+    },
+    {
+      "id": "GP2",
+      "nama": "GP2 Registry",
+      "token": "0362DC774C971ABAAFCAA6E4DA45C13F"
+    },
+    {
+      "id": "ALZHEIMER",
+      "nama": "Alzheimer Registry",
+      "token": "ISI_TOKEN_DI_SINI"
+    },
+    {
+      "id":"Database Clinical Trial Participan Pilot Study",
+      "nama": "Database Clinical Trial Participan Pilot Study",
+      "token": "14B1C23C80172BBDEA3BF5577A84B6C4"
+    },
+        {
+      "id":"TUMOR OTAK",
+      "nama": "Tumor Otak",
+      "token": "86E295D3349F4A7730ED0BF0B48792B7"
+    }
+  ]
+}
